@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>נחל מערות - מורשת עולמית</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&family=Assistant:wght@300;600;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Core Presentation Styles */
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #f59e0b;
+            --accent: #10b981;
+            --white: #ffffff;
+            --dark: #0f172a;
+            --arabic-font: 'Amiri', serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            background-color: #f1f5f9;
+            font-family: 'Heebo', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 40px 0;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+            padding: 60px 80px;
+            scroll-snap-align: start;
+        }
+
+        .slide-container::before {
+            content: "";
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .slide-container > * { position: relative; z-index: 1; }
+
+        h1 { font-family: 'Assistant', sans-serif; font-size: 80px; font-weight: 800; color: var(--primary); line-height: 1; }
+        .arabic-title { font-family: var(--arabic-font); color: var(--secondary); font-size: 65px; margin-top: 10px; }
+        .slide-title { font-size: 48px; font-weight: 700; color: var(--primary); margin-bottom: 30px; border-right: 12px solid var(--secondary); padding-right: 25px; text-align: right; }
+        
+        p, li { font-size: 22px; line-height: 1.6; color: #334155; }
+        .arabic-sub { font-family: var(--arabic-font); color: var(--secondary); font-size: 30px; }
+
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; }
+
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .tile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .tile { padding: 30px; border-radius: 20px; background: #f8fafc; border-bottom: 6px solid var(--secondary); text-align: center; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .tile i { font-size: 44px; color: var(--primary); margin-bottom: 20px; }
+
+        .image-wrapper { border-radius: 24px; overflow: hidden; height: 380px; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); border: 1px solid #e2e8f0; }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+        .activity-card { background: #fffcf0; border: 4px dashed var(--secondary); padding: 45px; border-radius: 30px; text-align: center; position: relative; }
+        .activity-header { position: absolute; top: -25px; right: 50px; background: var(--secondary); color: white; padding: 12px 35px; border-radius: 12px; font-weight: bold; font-size: 24px; }
+
+        table { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; }
+        th { background: var(--primary); color: white; padding: 22px; text-align: right; font-size: 24px; }
+        td { padding: 18px 22px; border-bottom: 1px solid #e2e8f0; font-size: 20px; background: #fdfdfd; }
+
+        .video-wrapper { width: 100%; height: 460px; border-radius: 24px; overflow: hidden; background: #000; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .video-wrapper iframe { width: 100%; height: 100%; border: none; }
+
+        .highlight-number { font-size: 95px; font-weight: 800; color: var(--secondary); display: block; line-height: 1; }
+
+        .footer { position: absolute; bottom: 30px; left: 80px; right: 80px; border-top: 1px solid #e2e8f0; padding-top: 20px; display: flex; justify-content: space-between; font-size: 16px; color: #64748b; }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Welcome & Submission Info -->
+    <div class="slide-container" style="justify-content: center; align-items: center; text-align: center;">
+        <h1>נחל מערות: מורשת עולמית</h1>
+        <h2 class="arabic-title">محمية وادي المغارات: تراث عالمي</h2>
+        <p style="font-size: 34px; margin-top: 30px; color: var(--primary);">מסע בעקבות התפתחות האדם בכרמל</p>
+        
+        <div style="margin-top: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 85%;">
+            <div style="padding: 25px; background: #f8fafc; border-radius: 20px; border: 2px solid var(--secondary);">
+                <p style="font-weight: 700; font-size: 26px;">מוגש על ידי:</p>
+                <p style="font-size: 24px;">מוחמד מאהר זבידאת</p>
+                <p class="arabic-sub" style="font-size: 24px;">بتقديم: محمد ماهر زبيدات</p>
+            </div>
+            <div style="padding: 25px; background: #f8fafc; border-radius: 20px; border: 2px solid var(--primary);">
+                <p style="font-weight: 700; font-size: 26px;">מוגש למורה:</p>
+                <p style="font-size: 24px;">מייסאא גנאים</p>
+                <p class="arabic-sub" style="font-size: 24px;">مقدم للمعلمة: ميساء غنايم</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 2: Importance -->
+    <div class="slide-container">
+        <h2 class="slide-title">מדוע האתר כל כך חשוב?<br><span class="arabic-sub">لماذا هذا الموقع مهم جداً؟</span></h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="image-wrapper">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Nahal_Me%27arot_Caves.jpg/1200px-Nahal_Me%27arot_Caves.jpg" alt="">
+                </div>
+                <div>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 30px;"><i class="fa-solid fa-clock-rotate-left" style="color: var(--secondary); margin-left: 15px;"></i> <strong>500,000 שנה:</strong> רצף התיישבות אנושי נדיר ביותר.</li>
+                        <li style="margin-bottom: 30px;"><i class="fa-solid fa-earth-americas" style="color: var(--secondary); margin-left: 15px;"></i> <strong>UNESCO:</strong> הכרה כאתר מורשת עולמית בעל ערך אוניברסלי.</li>
+                        <li style="margin-bottom: 30px;"><i class="fa-solid fa-dna" style="color: var(--secondary); margin-left: 15px;"></i> <strong>אבולוציה:</strong> הוכחה למפגש בין האדם הניאנדרטלי להומו-סאפיינס.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: The 4 Caves -->
+    <div class="slide-container">
+        <h2 class="slide-title">ארבע המערות המרכזיות<br><span class="arabic-sub">المغارات الأربع الرئيسية</span></h2>
+        <div class="content-area">
+            <div class="tile-grid">
+                <div class="tile">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <h3>מערת התנור (טאבון)</h3>
+                    <h3 class="arabic-sub">مغارة الطابون</h3>
+                    <p>כאן רואים את שכבות הזמן. עדות לשימוש באש כבר לפני מאות אלפי שנים.</p>
+                </div>
+                <div class="tile">
+                    <i class="fa-solid fa-person-shelter"></i>
+                    <h3>מערת הגמל</h3>
+                    <h3 class="arabic-sub">مغارة الجمل</h3>
+                    <p>מערה ששימשה למגורים, ובה מוצגים כיום פסלים משוחזרים של האדם הקדמון.</p>
+                </div>
+                <div class="tile">
+                    <i class="fa-solid fa-film"></i>
+                    <h3>מערת הנחל (אל-ואד)</h3>
+                    <h3 class="arabic-sub">مغارة الواد</h3>
+                    <p>המערה הארוכה ביותר. כאן חיה התרבות הנאטופית שעברה ליישובי קבע.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Wildlife -->
+    <div class="slide-container">
+        <h2 class="slide-title">בעלי החיים בשמורה<br><span class="arabic-sub">الحيوانات في المحمية</span></h2>
+        <div class="content-area">
+            <div class="tile-grid">
+                <div class="image-wrapper" style="height: 320px;">
+                    <img src="https://images.unsplash.com/photo-1547407139-3c921a66005c?auto=format&fit=crop&w=500&q=80" alt="">
+                    <div style="background: rgba(0,0,0,0.7); color: white; padding: 10px; text-align: center;">צבי ארצישראלי / الغزال</div>
+                </div>
+                <div class="image-wrapper" style="height: 320px;">
+                    <img src="https://images.unsplash.com/photo-1574068468668-a05a11f871da?auto=format&fit=crop&w=500&q=80" alt="[Image of Griffon Vulture]">
+                    <div style="background: rgba(0,0,0,0.7); color: white; padding: 10px; text-align: center;">נשר מקראי / النسر</div>
+                </div>
+                <div class="image-wrapper" style="height: 320px;">
+                    <img src="https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?auto=format&fit=crop&w=500&q=80" alt="">
+                    <div style="background: rgba(0,0,0,0.7); color: white; padding: 10px; text-align: center;">שפן סלעים / وبر الصخور</div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 25px; font-weight: bold;">השמורה מהווה מקלט לבעלי חיים רבים הנהנים מהמצוקים והחורש הים-תיכוני.</p>
+        </div>
+    </div>
+
+    <!-- Slide 5: Video -->
+    <div class="slide-container">
+        <h2 class="slide-title">נחל מערות בתנועה<br><span class="arabic-sub">محمية وادي المغارات في فيديو</span></h2>
+        <div class="content-area">
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/SshZ9K0i8mU" title="נחל מערות - סרטון הסבר" allowfullscreen></iframe>
+            </div>
+            <p style="margin-top: 20px; text-align: center; font-weight: 700;">צפו ביופי ובחשיבות של השמורה בסרטון קצר של רשות הטבע והגנים</p>
+        </div>
+    </div>
+
+    <!-- Slide 6: Activity Card 1 -->
+    <div class="slide-container">
+        <div class="activity-card">
+            <div class="activity-header">כרטיסייה מס' 1: משימת הישרדות</div>
+            <h2 style="margin-bottom: 25px;">לו הייתם חיים בתקופת האבן...</h2>
+            <h2 class="arabic-sub">لو كنتم تعيشون في العصر الحجري...</h2>
+            <p style="font-size: 26px; margin-top: 20px;">מדוע בחר האדם הקדמון דווקא במצוק הכרמל להקמת ביתו?</p>
+            <div style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
+                <div class="tile" style="width: 250px; background: white;">הגנה מחיות טרף</div>
+                <div class="tile" style="width: 250px; background: white;">תצפית על הציד</div>
+                <div class="tile" style="width: 250px; background: white;">מקורות מים קרובים</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Conclusion -->
+    <div class="slide-container" style="background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%); text-align: center; justify-content: center; align-items: center; color: white;">
+        <h1 style="color: var(--secondary); font-size: 90px;">תודה רבה!</h1>
+        <h2 class="arabic-title" style="color: white; font-size: 75px;">شكراً لكم!</h2>
+        <p style="color: #cbd5e1; font-size: 32px; margin-top: 40px;">מקווים שנהניתם מהמסע בזמן!</p>
+        
+        <div style="margin-top: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 80%;">
+            <div style="padding: 20px; border: 1px solid rgba(255,255,255,0.3); border-radius: 15px;">
+                <p style="color: white; font-weight: bold;">מוחמד מאהר זבידאת</p>
+                <p style="color: #94a3b8; font-size: 18px;">תלמיד מגיש</p>
+            </div>
+            <div style="padding: 20px; border: 1px solid rgba(255,255,255,0.3); border-radius: 15px;">
+                <p style="color: white; font-weight: bold;">המורה: מייסאא גנאים</p>
+                <p style="color: #94a3b8; font-size: 18px;">מורה מנחה</p>
+            </div>
+        </div>
+
+        <div class="footer" style="border-color: rgba(255,255,255,0.2); color: #94a3b8;">
+            <span>שמורת טבע נחל מערות</span>
+            <span>2024</span>
+        </div>
+    </div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
